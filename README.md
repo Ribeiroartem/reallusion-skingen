@@ -75,3 +75,4 @@ Presets and autosave history live under `%APPDATA%\Reallusion\Skingen\`. Autosav
 Reallusion Skingen is a product of Reallusion Inc. Windows is a trademark of Microsoft Corporation. FBX is a trademark of Autodesk, Inc. glTF is a trademark of The Khronos Group Inc. All other product names are trademarks of their respective owners.
 
 <!-- m:1e8003f66c -->
+
